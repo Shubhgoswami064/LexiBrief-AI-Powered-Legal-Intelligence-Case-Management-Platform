@@ -219,3 +219,5 @@ export default function UploadForm() {
     </form>
   );
 }
+
+// client Component
