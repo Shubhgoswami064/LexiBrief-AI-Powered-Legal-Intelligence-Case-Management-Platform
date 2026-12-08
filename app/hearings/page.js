@@ -26,6 +26,7 @@ function whenLabel(date) {
 export default async function HearingsPage() {
   const session = await auth();
   if (!session) redirect("/login");
+}
 
   const todayStart = istDayRange(0).start;
   const include = {
