@@ -31,3 +31,5 @@ export default async function UploadPage() {
     </div>
   );
 }
+
+// Server Component
