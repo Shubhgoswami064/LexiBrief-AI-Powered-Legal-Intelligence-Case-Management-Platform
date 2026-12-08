@@ -68,8 +68,9 @@ def load_dotenv(path=".env"):
         pass
 
 
-# Local development only: python api/extract.py
 if __name__ == "__main__":
     load_dotenv()
     print("Extractor running on http://127.0.0.1:8000")
     HTTPServer(("127.0.0.1", 8000), handler).serve_forever()
+
+#extraction
