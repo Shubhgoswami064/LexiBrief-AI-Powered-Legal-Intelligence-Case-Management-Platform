@@ -28,7 +28,7 @@ export default function AutoSummarize({ judgmentId }) {
     if (started.current) return;
     started.current = true;
     run();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
+    
   }, []);
 
   useEffect(() => {
@@ -64,3 +64,5 @@ export default function AutoSummarize({ judgmentId }) {
     </div>
   );
 }
+
+//client Component
